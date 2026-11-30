@@ -1,0 +1,56 @@
+[
+ {
+  "id": "ryzen-5700u-laptop",
+  "cpu": "AMD Ryzen 7 5700U (Zen 2)",
+  "cores": "8C/16T",
+  "isa": "AVX2, no AVX-512",
+  "ram_gb": 16,
+  "gpu": "Radeon iGPU (unused)",
+  "kind": "laptop (Lenovo ThinkPad E15 Gen 3)"
+ },
+ {
+  "id": "i5-12600k-server",
+  "cpu": "Intel Core i5-12600K (Alder Lake)",
+  "cores": "6P + 4E, 16T",
+  "isa": "AVX2 + AVX-VNNI, no AVX-512",
+  "ram_gb": 30,
+  "gpu": "none (UHD 770 unused)",
+  "kind": "home server"
+ },
+ {
+  "id": "hetzner-4vcpu-epyc-rome",
+  "cpu": "AMD EPYC (Rome), virtualised",
+  "cores": "4 vCPU",
+  "isa": "AVX2",
+  "ram_gb": 7,
+  "gpu": "none",
+  "kind": "Hetzner Cloud vServer (plan not recorded; 4 vCPU / 8 GB matches CPX31, inferred)"
+ },
+ {
+  "id": "modal-cpu-8",
+  "cpu": "Modal cloud CPU (model not recorded)",
+  "cores": "8 cores",
+  "isa": "x86-64",
+  "ram_gb": null,
+  "gpu": "none",
+  "kind": "Modal container"
+ },
+ {
+  "id": "ryzen-4750u",
+  "cpu": "AMD Ryzen 7 PRO 4750U (Zen 2)",
+  "cores": "8C/16T",
+  "isa": "AVX2",
+  "ram_gb": null,
+  "gpu": "none used",
+  "kind": "third-party laptop (transcribe.cpp catalogue)"
+ },
+ {
+  "id": "modal-a10g",
+  "cpu": "Modal cloud container",
+  "cores": null,
+  "isa": "x86-64",
+  "ram_gb": null,
+  "gpu": "NVIDIA A10G (24 GB)",
+  "kind": "Modal GPU container"
+ }
+]
